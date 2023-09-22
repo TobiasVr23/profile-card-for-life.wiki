@@ -1,0 +1,1 @@
+<img src="https://github.com/TobiasVr23/profile-card-for-life/assets/112855854/8260fb0c-2522-4351-be9b-eda10ec89090" width=40% height=40%> 
